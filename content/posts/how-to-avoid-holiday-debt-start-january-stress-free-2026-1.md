@@ -2,6 +2,7 @@
 title: How to Avoid Holiday Debt and Start January Stress-Free
 slug: how-to-avoid-holiday-debt-start-january-stress-free-2026
 date: 2026-12-02T00:00:00Z
+lastmod: ""
 description: >-
   Holiday shopping doesn't have to mean January debt. Here's a simple plan to
   set a budget, pay smartly and avoid the credit card and BNPL traps.
@@ -16,6 +17,7 @@ tags:
   - " Payoff Credit Card Strategy "
   - Household Budget
 author: Raja
+featured_image_alt: Shopping bags and wrapped holiday gifts next to a credit card and calculator
 draft: false
 ---
 The holidays are the one time of year when almost everyone spends more than usual, and January is when the bill arrives. A few gifts here, a few travel costs there, some groceries for a big dinner, and by New Year's Day the credit card balance is much higher than anyone planned.
