@@ -2,6 +2,7 @@
 title: "Investing in ETFs for Beginners: A Simple Guide"
 slug: investing-in-etfs-for-beginners
 date: 2026-12-14T00:00:00Z
+lastmod: ""
 description: >-
   New to investing? This beginner's guide to ETFs explains how they work, what
   to look for, and how to buy your first ETF with as little as $1.
@@ -64,5 +65,3 @@ A simple mix such as 70% US stocks, 20% international stocks and 10% bonds is a 
 ## Bottom Line
 
 Investing in ETFs for beginners can be as simple as one low-cost index fund bought every month. Start small, keep fees low, and give your money years to grow.
-
-*This article is for education only and isn't investment advice. All investing involves risk, including the loss of money.*
