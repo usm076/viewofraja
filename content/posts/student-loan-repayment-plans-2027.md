@@ -2,6 +2,7 @@
 title: Which Student Loan Repayment Plan Is Best in 2027?
 slug: student-loan-repayment-plans-2027
 date: 2026-12-28T00:00:00Z
+lastmod: ""
 description: >-
   Student loan repayment plans changed in 2026. Compare RAP, the Tiered Standard
   plan and IBR, see who qualifies, and find the best plan for you in 2027.
@@ -72,7 +73,7 @@ For low earners and people who expect forgiveness, IBR can beat RAP because of t
 
 ## What Former SAVE Borrowers Should Do
 
-The SAVE plan ended by court order on March 10, 2026. If you were on SAVE, you'll need to move to another plan. Compare RAP and IBR with your actual income using the Loan Simulator on StudentAid.gov before you choose.
+The SAVE plan ended by court order on March 10, 2026. If you were on SAVE, you'll need to move to another plan. Compare RAP and IBR with your actual income using the Loan Simulator on StudentAid.gov before you choose. Our earlier article, [SAVE Plan Is Over: What Student Loan Borrowers Do Now](/posts/save-plan-ending-student-loan-repayment-options-2026/), covers what happened to SAVE in more detail.
 
 ## Which Student Loan Repayment Plan Is Best for You?
 
