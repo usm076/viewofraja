@@ -2,6 +2,7 @@
 title: "Teacher Loan Forgiveness 2027: Who Qualifies and How Much"
 slug: teacher-loan-forgiveness
 date: 2026-12-20T00:00:00Z
+lastmod: ""
 description: >-
   Teacher Loan Forgiveness can cancel up to $17,500 of federal student loans
   after five years at a low-income school. Check eligibility and how to apply.
@@ -71,5 +72,3 @@ Check which plan you are on before comparing TLF and PSLF, because your plan aff
 ## Bottom Line
 
 Teacher Loan Forgiveness can cancel $5,000 to $17,500 of your federal student loans after five straight years at a low-income school. Compare it with PSLF first, since the same years can't count twice. Then get your school to certify your service and send the form to your servicer.
-
-*Rules can change. Confirm the details on StudentAid.gov or with your loan servicer before you apply.*
