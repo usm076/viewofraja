@@ -1,19 +1,37 @@
 ---
-title: "Bitcoin Crashes to $90K: Mt. Gox Transfers, Technical Breakdown & Market Analysis November 2025"
+seo_title: "Bitcoin Crashes to $90K: Mt. Gox, Technical Breakdown & Market Analysis 2025"
+meta_description: >-
+  Bitcoin fell 14.5% in 7 days to $90,140. Complete analysis of Mt. Gox
+  transfers, technical breakdown, and $1.1T market wipeout. What investors need
+  to know.
+toc: true
+title: >-
+  Bitcoin Crashes to $90K: Mt. Gox Transfers, Technical Breakdown & Market
+  Analysis November 2025
+slug: bitcoin-crash-november-2025-mt-gox-analysis
 date: 2025-11-18T01:00:00Z
 lastmod: 2025-11-18T01:00:00Z
-description: "Bitcoin plunges 14.5% in 7 days to $90,140 as Mt. Gox moves $936M, technical support breaks, and $1.1T evaporates from crypto markets. Complete analysis of the crash and what's next."
-slug: "bitcoin-crash-november-2025-mt-gox-analysis"
-categories: ["Cryptocurrency", "Market Analysis", "Bitcoin"]
-tags: ["Bitcoin Crash", "Mt. Gox", "Crypto Market", "Bitcoin Price", "Market Analysis", "Technical Analysis", "Crypto Trading", "Bitcoin 2025"]
-author: "Raja"
+description: >-
+  Bitcoin plunges 14.5% in 7 days to $90,140 as Mt. Gox moves $936M, technical
+  support breaks, and $1.1T evaporates from crypto markets. Complete analysis of
+  the crash and what's next.
+categories:
+  - Cryptocurrency
+  - Market Analysis
+  - Bitcoin
+tags:
+  - Bitcoin Crash
+  - Mt. Gox
+  - Crypto Market
+  - Bitcoin Price
+  - Market Analysis
+  - Technical Analysis
+  - Crypto Trading
+  - Bitcoin 2025
+author: Raja
+featured_image: /images/bitcoin-crash-november-2025.jpg
 draft: false
-featured_image: "/images/bitcoin-crash-november-2025.jpg"
-seo_title: "Bitcoin Crashes to $90K: Mt. Gox, Technical Breakdown & Market Analysis 2025"
-meta_description: "Bitcoin fell 14.5% in 7 days to $90,140. Complete analysis of Mt. Gox transfers, technical breakdown, and $1.1T market wipeout. What investors need to know."
-toc: true
 ---
-
 Bitcoin experienced a dramatic 5.2% decline over the past 24 hours, falling to $90,140 and extending its 7-day losses to a staggering -14.5%. This sharp correction has wiped over $1.1 trillion from the broader cryptocurrency market since October, leaving investors questioning whether this is a temporary pullback or the beginning of a prolonged bear market.
 
 The crash comes from a perfect storm of three major factors: Mt. Gox creditor repayments triggering sell pressure fears, critical technical support levels breaking down, and a systemic deleveraging event across crypto markets. Understanding these dynamics is crucial for any investor navigating this volatile period.
@@ -544,8 +562,6 @@ Whether you're a long-term holder, active trader, or potential new investor, the
 **The Bottom Line**: Bitcoin's crash to $90K is significant but not unprecedented. The combination of Mt. Gox fears, technical breakdown, and leverage unwind has created a challenging environment. However, for those with appropriate risk tolerance and long-term perspective, current prices may represent an opportunity. The next few weeks will be critical in determining whether this is a buying opportunity or the start of a deeper correction.
 
 ---
-
-*This analysis is for informational purposes only and should not be considered financial advice. Cryptocurrency investments are highly volatile and risky. Always conduct your own research and consult with financial professionals before making investment decisions. Never invest more than you can afford to lose.*
 
 **Last Updated**: November 18, 2025, 4:00 PM EST  
 **Next Update**: November 20, 2025 (or sooner if significant developments occur)
