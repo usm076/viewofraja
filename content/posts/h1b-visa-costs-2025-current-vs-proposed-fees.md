@@ -1,18 +1,29 @@
 ---
-title: "H1B Visa Costs 2025: Current Fees vs Proposed $100K Hike — Complete Financial Impact"
+title: >-
+  H1B Visa Costs 2025: Current Fees vs Proposed $100K Hike — Complete Financial
+  Impact
+slug: h1b-visa-costs-2025-current-vs-proposed-fees
 date: 2025-09-15T10:00:00Z
-description: "The proposed $100,000 H1B fee would change everything. See the full cost breakdown, how it impacts employers and workers, and financial planning strategies whether the fee passes or not."
-slug: "h1b-visa-costs-2025-current-vs-proposed-fees"
-categories: ["Immigration", "Financial Planning"]
-tags: ["H1B visa", "immigration costs", "visa fees", "financial planning", "2025"]
-author: "Raja"
+lastmod: ""
+description: >-
+  The proposed $100,000 H1B fee would change everything. See the full cost
+  breakdown, how it impacts employers and workers, and financial planning
+  strategies whether the fee passes or not.
+categories:
+  - Immigration
+  - Financial Planning
+tags:
+  - H1B visa
+  - immigration costs
+  - visa fees
+  - financial planning
+  - "2025"
+author: Raja
 draft: false
 ---
-
 # H1B Visa Costs 2025: Current Fees vs. Proposed $100K Fee - Complete Breakdown
 
 The proposed $100,000 H1B visa fee represents a seismic shift in immigration policy that would fundamentally change the economics of skilled worker visas. Let's break down exactly what this means financially.
-
 
 ## Current H1B Visa Costs (2025)
 
@@ -31,7 +42,6 @@ The proposed $100,000 H1B visa fee represents a seismic shift in immigration pol
 - **Small Company (<25 employees):** $3,710-$9,515
 - **Large Company (25+ employees):** $4,460-$10,265
 - **With Premium Processing:** $7,265-$13,070
-
 
 ## Proposed $100K Fee: The Numbers
 
@@ -65,7 +75,6 @@ H1B visas are typically valid for 3 years, renewable once:
 | $100,000 | 100% | 12 months |
 | $150,000 | 67% | 8 months |
 | $200,000 | 50% | 6 months |
-
 
 ## Regional Impact Analysis
 
@@ -106,7 +115,6 @@ H1B visas are typically valid for 3 years, renewable once:
 | L-1 (Intracompany Transfer) | $2,000-$5,000 | 2-6 months | Foreign office experience |
 | EB-2/EB-3 Green Card | $5,000-$15,000 | 2-10 years | Permanent residency |
 
-
 ## Financial Planning Strategies
 
 ### For Prospective H1B Applicants
@@ -140,7 +148,6 @@ H1B visas are typically valid for 3 years, renewable once:
 - **Phased rollout:** Gradual fee increases over 2-3 years
 - **Renewal impact:** Existing H1B holders face new fees at renewal
 
-
 ## Bottom Line
 
 The proposed $100K H1B fee represents a 20-25x increase from current costs, fundamentally changing the economics of skilled immigration. This would:
@@ -165,5 +172,3 @@ The proposed $100K H1B fee represents a 20-25x increase from current costs, fund
 - **Financial advisors** - Help structure savings and payment strategies  
 - **Employer HR departments** - Understand company sponsorship policies
 - **Alternative visa consultants** - Explore O-1, L-1, and other options
-
-*Disclaimer: Immigration law is complex and changes frequently. This article provides general information only and should not be considered legal advice. Consult with qualified immigration attorneys for specific situations.*
