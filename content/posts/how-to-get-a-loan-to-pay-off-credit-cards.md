@@ -2,6 +2,7 @@
 title: How to Get a Loan to Pay Off Credit Cards
 slug: how-to-get-a-loan-to-pay-off-credit-cards
 date: 2026-12-16T00:00:00Z
+lastmod: ""
 description: >-
   Personal loans average about 12.5% APR vs about 21% on credit cards. Here's
   how to get a loan to pay off credit cards, step by step, and avoid the traps.
@@ -65,5 +66,3 @@ After approval, pay every card to zero right away. Keep the old accounts open bu
 ## Bottom Line
 
 Getting a loan to pay off credit cards works when it lowers your rate and you stop adding new card debt. Prequalify with several lenders, compare APRs, and pay the cards off the day the money arrives.
-
-*Rates are averages as of November 2026 and change often. This article is for education only and isn't financial advice.*
