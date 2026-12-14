@@ -16,7 +16,7 @@ tags:
 author: Raja
 draft: false
 ---
-"Save three to six months of expenses" is common advice, but it leaves out the key question: three to six months of *which* expenses, and should you aim for three or six? Calculating your emergency fund takes about 15 minutes. This guide gives you the formula, a worked example, and how to adjust it for your situation.
+"Save three to six months of expenses" is common advice, but it leaves out the key question: three to six months of *which* expenses, and should you aim for three or six? Calculating your emergency fund takes about 15 minutes. This guide gives you the formula, a worked example, and how to adjust it for your situation. If you are still deciding whether three to six months is right for you, our [emergency fund guide](/posts/emergency-fund-guide/) explains why the usual rule often falls short.
 
 ## Step 1: List Your Essential Monthly Expenses
 
@@ -71,6 +71,8 @@ Count only cash you can reach within a day or two, such as savings or a money ma
 ## Step 5: Turn the Gap Into a Monthly Goal
 
 Divide the gap by the number of months you want to take. Sara wants to finish in 24 months, so she needs to save about $727 a month. If that is too much, set a first target of one month's expenses ($3,740). It covers most car repairs and medical bills, and reaching it builds momentum.
+
+Need ideas to save faster? See [how to build an emergency fund fast](/posts/establish-emergency-fund-guide-2025/).
 
 ## Where to Keep Your Emergency Fund
 
