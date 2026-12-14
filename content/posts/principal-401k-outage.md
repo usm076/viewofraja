@@ -1,7 +1,8 @@
 ---
 title: "Principal 401(k) Outage: Is Your Money Safe? What to Do Now"
 slug: principal-401k-outage
-date: 2026-12-14T19:00:00Z
+date: 2026-12-15T00:00:00Z
+lastmod: ""
 description: >-
   Principal's 401(k) outage left millions locked out for nearly two weeks.
   Here's what happened, whether your money is safe, and the steps to take now.
