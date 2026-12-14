@@ -2,6 +2,7 @@
 title: "Student Loan Discharge Application: How to Apply"
 slug: student-loan-discharge-application
 date: 2026-12-22T00:00:00Z
+lastmod: ""
 description: >-
   Your federal student loans may be wiped out if your school closed, misled you,
   or you became disabled. Find the right discharge application and apply.
@@ -71,5 +72,3 @@ Applying for a discharge is free. Never pay a company to file for you, and never
 ## Bottom Line
 
 If your school closed, misled you, or you can no longer work because of a disability, a student loan discharge application could cancel your federal loans completely. Find the right form on StudentAid.gov, gather your proof, and send it to your servicer.
-
-*This article is for education only. Rules change, so confirm the details on StudentAid.gov or with your loan servicer.*
