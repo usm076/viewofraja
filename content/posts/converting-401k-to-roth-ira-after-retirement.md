@@ -2,6 +2,7 @@
 title: Converting a 401(k) to a Roth IRA After Retirement
 slug: converting-401k-to-roth-ira-after-retirement
 date: 2026-12-12T00:00:00Z
+lastmod: ""
 description: >-
   Thinking of converting your 401(k) to a Roth IRA after retirement? Learn how
   the tax works, the best years to convert, and the Medicare trap to avoid.
@@ -63,5 +64,3 @@ If you are already over 59½, only the second rule matters to you.
 ## Bottom Line
 
 Converting your 401(k) to a Roth IRA after retirement works best in small, planned steps during your low-income years. Watch the tax brackets and the IRMAA limits each year. Roth conversions can't be reversed, so run the numbers with a tax professional before you start.
-
-*This article is for education only and isn't tax or investment advice.*
