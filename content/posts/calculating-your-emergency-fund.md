@@ -2,6 +2,7 @@
 title: "Calculating Your Emergency Fund: A Simple Formula"
 slug: calculating-your-emergency-fund
 date: 2026-12-18T00:00:00Z
+lastmod: ""
 description: >-
   How much should your emergency fund be? Use this simple formula, a worked
   example, and a checklist to find your number and where to keep it.
@@ -87,5 +88,3 @@ Redo the math when your rent changes, you have a child, buy a home, or change jo
 ## Bottom Line
 
 Calculating your emergency fund comes down to one line: essential monthly expenses × the months your situation needs. Find your number, subtract what you have, and automate a monthly transfer until you reach it.
-
-*This article is for education only and isn't financial advice.*
