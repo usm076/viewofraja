@@ -1,5 +1,5 @@
 ---
-title: "Teacher Loan Forgiveness 2027: Who Qualifies and How Much"
+title: Teacher Loan Forgiveness Requirements and Amounts for 2027
 slug: teacher-loan-forgiveness
 date: 2026-12-20T00:00:00Z
 lastmod: ""
