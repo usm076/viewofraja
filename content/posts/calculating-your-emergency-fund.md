@@ -1,5 +1,5 @@
 ---
-title: "Calculating Your Emergency Fund: A Simple Formula"
+title: How to Calculate Your Emergency Fund
 slug: calculating-your-emergency-fund
 date: 2026-12-18T00:00:00Z
 lastmod: ""
