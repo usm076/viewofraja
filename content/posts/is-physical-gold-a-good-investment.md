@@ -1,7 +1,8 @@
 ---
-title: Is Physical Gold a Good Investment Right Now?
+title: "Physical Gold Investment: Is It Worth Buying in 2027"
 slug: is-physical-gold-a-good-investment
 date: 2026-12-24T00:00:00Z
+lastmod: ""
 description: >-
   Is physical gold a good investment right now? Gold is about 30% below its
   January record. See the real costs of coins and bars, the risks, and who it
