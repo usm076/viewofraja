@@ -1,5 +1,5 @@
 ---
-title: "Principal 401(k) Outage: Is Your Money Safe? What to Do Now"
+title: "Principal 401(k) Outage: What Happened and What to Do Now"
 slug: principal-401k-outage
 date: 2026-12-15T00:00:00Z
 lastmod: ""
