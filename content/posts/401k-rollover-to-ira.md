@@ -1,7 +1,8 @@
 ---
-title: Should You Roll Over Your 401(k) Into an IRA?
+title: "401(k) Rollover to IRA: When and How to Do It"
 slug: 401k-rollover-to-ira
 date: 2026-12-30T00:00:00Z
+lastmod: ""
 description: >-
   Thinking about a 401(k) rollover to an IRA? Compare your options, avoid the
   20% withholding trap, and learn when rolling over makes sense and when it
