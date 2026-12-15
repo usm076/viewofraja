@@ -1,7 +1,8 @@
 ---
-title: How Can You Avoid Paying Interest on a Credit Card?
+title: How to Avoid Paying Interest on a Credit Card
 slug: how-to-avoid-credit-card-interest
 date: 2026-12-26T00:00:00Z
+lastmod: ""
 description: >-
   Learn how to avoid interest on a credit card: use your grace period, pay the
   statement balance, skip cash advances, and use 0% APR offers the right way.
