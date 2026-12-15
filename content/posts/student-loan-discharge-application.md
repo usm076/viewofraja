@@ -1,5 +1,5 @@
 ---
-title: "Student Loan Discharge Application: How to Apply"
+title: How to Apply for a Student Loan Discharge in 2027
 slug: student-loan-discharge-application
 date: 2026-12-22T00:00:00Z
 lastmod: ""
