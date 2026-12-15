@@ -1,5 +1,5 @@
 ---
-title: "Investing in ETFs for Beginners: A Simple Guide"
+title: How to Start Investing in ETFs for Beginners
 slug: investing-in-etfs-for-beginners
 date: 2026-12-14T00:00:00Z
 lastmod: ""
