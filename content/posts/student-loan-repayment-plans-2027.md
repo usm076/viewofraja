@@ -1,5 +1,5 @@
 ---
-title: Which Student Loan Repayment Plan Is Best in 2027?
+title: "Student Loan Repayment Plans 2027: RAP vs IBR Compared"
 slug: student-loan-repayment-plans-2027
 date: 2026-12-28T00:00:00Z
 lastmod: ""
